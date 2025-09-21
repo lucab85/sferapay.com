@@ -55,6 +55,7 @@ const Contact = () => {
                   variant="secondary" 
                   className="w-full bg-white text-primary hover:bg-white/90"
                   size="lg"
+                  onClick={() => window.open('https://docs.google.com/presentation/d/e/2PACX-1vQiaHizSNHS-5TKHNPKCLtS031h_usphcxqmd2uaSOADfgc8WOkJ2naCNX_2t7sMV64AXcj-TsGus1v/pub?start=false&loop=false&delayms=3000&slide=id.p1', '_blank')}
                 >
                   Request Investor Deck
                   <FileText className="ml-2 h-4 w-4" />
@@ -95,6 +96,7 @@ const Contact = () => {
                 <Button 
                   className="w-full bg-accent hover:bg-accent/90" 
                   size="lg"
+                  onClick={() => window.open('https://docs.google.com/presentation/d/e/2PACX-1vQiaHizSNHS-5TKHNPKCLtS031h_usphcxqmd2uaSOADfgc8WOkJ2naCNX_2t7sMV64AXcj-TsGus1v/pub?start=false&loop=false&delayms=3000&slide=id.p1', '_blank')}
                 >
                   Schedule Demo
                   <Calendar className="ml-2 h-4 w-4" />
@@ -104,6 +106,7 @@ const Contact = () => {
                   variant="outline" 
                   className="w-full border-primary text-primary hover:bg-primary hover:text-primary-foreground"
                   size="lg"
+                  onClick={() => window.open('https://docs.google.com/presentation/d/e/2PACX-1vQiaHizSNHS-5TKHNPKCLtS031h_usphcxqmd2uaSOADfgc8WOkJ2naCNX_2t7sMV64AXcj-TsGus1v/pub?start=false&loop=false&delayms=3000&slide=id.p1', '_blank')}
                 >
                   Download Technical Overview
                   <ArrowRight className="ml-2 h-4 w-4" />
@@ -123,10 +126,10 @@ const Contact = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Button variant="outline" size="lg">
-                hello@sferapay.com
+                info@sferapay.com
               </Button>
               <Button variant="outline" size="lg">
-                +1 (555) 123-4567
+                +31 612255399
               </Button>
             </div>
           </div>

@@ -27,7 +27,7 @@ const Navigation = () => {
           </a>
         </div>
         
-        <Button variant="default" className="bg-accent hover:bg-accent/90 text-accent-foreground">
+  <Button variant="default" className="bg-accent hover:bg-accent/90 text-accent-foreground" onClick={() => window.open('https://docs.google.com/presentation/d/e/2PACX-1vQiaHizSNHS-5TKHNPKCLtS031h_usphcxqmd2uaSOADfgc8WOkJ2naCNX_2t7sMV64AXcj-TsGus1v/pub?start=false&loop=false&delayms=3000&slide=id.p1', '_blank')}>
           Request Demo
         </Button>
       </div>

@@ -58,7 +58,7 @@ const Solution = () => {
               ))}
             </div>
             
-            <Button className="bg-gradient-accent text-white hover:shadow-glow transition-all duration-300" size="lg">
+            <Button className="bg-gradient-accent text-white hover:shadow-glow transition-all duration-300" size="lg" onClick={() => window.open('https://docs.google.com/presentation/d/e/2PACX-1vQiaHizSNHS-5TKHNPKCLtS031h_usphcxqmd2uaSOADfgc8WOkJ2naCNX_2t7sMV64AXcj-TsGus1v/pub?start=false&loop=false&delayms=3000&slide=id.p1', '_blank')}>
               View Technical Architecture
               <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
