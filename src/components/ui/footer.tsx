@@ -8,7 +8,7 @@ const Footer = () => {
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
               <div className="h-8 w-8 rounded bg-accent"></div>
-              <span className="text-xl font-bold">FlowPay Global</span>
+              <span className="text-xl font-bold">SpherePay</span>
             </div>
             <p className="text-primary-foreground/80 text-sm leading-relaxed">
               Bridging digital currencies for seamless global payments through CBDC networks.
@@ -49,7 +49,7 @@ const Footer = () => {
         <Separator className="bg-primary-foreground/20 mb-6" />
         
         <div className="flex flex-col md:flex-row justify-between items-center text-sm text-primary-foreground/60">
-          <p>© 2024 FlowPay Global. All rights reserved.</p>
+          <p>© 2024 SpherePay. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-accent transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-accent transition-colors">Terms of Service</a>

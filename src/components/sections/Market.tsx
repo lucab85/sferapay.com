@@ -100,7 +100,7 @@ const Market = () => {
               Competitive Differentiation
             </h3>
             <p className="text-lg text-muted-foreground">
-              FlowPay's unique positioning at the crossroads of fintech innovation and central bank infrastructure
+              SpherePay's unique positioning at the crossroads of fintech innovation and central bank infrastructure
             </p>
           </div>
 

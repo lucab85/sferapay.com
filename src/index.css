@@ -17,7 +17,7 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
 
-    /* FlowPay Brand Colors */
+    /* SpherePay Brand Colors */
     --primary: 220 70% 15%; /* Deep navy blue for trust */
     --primary-foreground: 0 0% 98%;
     --primary-light: 220 60% 25%; /* Lighter navy for hover states */
@@ -82,7 +82,7 @@ All colors MUST be HSL.
     --popover: 222.2 84% 4.9%;
     --popover-foreground: 210 40% 98%;
 
-    /* FlowPay Brand Colors - Dark Mode */
+    /* SpherePay Brand Colors - Dark Mode */
     --primary: 220 70% 85%; /* Light navy for dark mode */
     --primary-foreground: 220 70% 15%;
     --primary-light: 220 60% 75%;
