@@ -18,7 +18,7 @@ const Solution = () => {
     {
       icon: <Globe className="h-6 w-6" />,
       title: "Atomic Settlement",
-      description: "Bank A tokenizes to CBDC → SpherePay routes with FX swap → Bank B redeems in seconds"
+      description: "Bank A tokenizes to CBDC → SferaPay routes with FX swap → Bank B redeems in seconds"
     }
   ];
 
@@ -27,7 +27,7 @@ const Solution = () => {
       <div className="container mx-auto px-4">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <Badge className="mb-4 bg-accent/10 text-accent border-accent/20">
-            SpherePay Platform
+            SferaPay Platform
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-primary">
             "Stripe for CBDC Rails"
@@ -89,7 +89,7 @@ const Solution = () => {
                     2
                   </div>
                   <div>
-                    <div className="font-medium text-foreground">SpherePay Routing</div>
+                    <div className="font-medium text-foreground">SferaPay Routing</div>
                     <div className="text-sm text-muted-foreground">Atomic FX swap with full transparency and compliance</div>
                   </div>
                 </div>

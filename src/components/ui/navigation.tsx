@@ -8,7 +8,7 @@ const Navigation = () => {
         <div className="flex items-center space-x-2">
           <div className="flex items-center space-x-2">
             <div className="h-8 w-8 rounded bg-gradient-hero"></div>
-            <span className="text-xl font-bold text-primary">SpherePay</span>
+            <span className="text-xl font-bold text-primary">SferaPay</span>
           </div>
         </div>
         

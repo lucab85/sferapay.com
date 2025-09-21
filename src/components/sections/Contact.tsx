@@ -15,7 +15,7 @@ const Contact = () => {
             Join the Payment Revolution
           </h2>
           <p className="text-xl text-muted-foreground">
-            SpherePay is at the forefront of a paradigm shift in payments. 
+            SferaPay is at the forefront of a paradigm shift in payments. 
             We have a unique first-mover advantage aligning with central banks' CBDC rollouts.
           </p>
         </div>
@@ -119,11 +119,11 @@ const Contact = () => {
               Ready to Transform Global Payments?
             </h3>
             <p className="text-muted-foreground mb-6">
-              Contact our team to learn how SpherePay can revolutionize your cross-border payment infrastructure.
+              Contact our team to learn how SferaPay can revolutionize your cross-border payment infrastructure.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Button variant="outline" size="lg">
-                hello@spherepay.com
+                hello@sferapay.com
               </Button>
               <Button variant="outline" size="lg">
                 +1 (555) 123-4567
