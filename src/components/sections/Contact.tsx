@@ -2,6 +2,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Mail, FileText, Calendar, ArrowRight, Rocket } from "lucide-react";
+import { trackButtonClick } from "@/lib/utils";
 
 const Contact = () => {
   return (
@@ -55,7 +56,7 @@ const Contact = () => {
                   variant="secondary" 
                   className="w-full bg-white text-primary hover:bg-white/90"
                   size="lg"
-                  onClick={() => window.open('https://docs.google.com/presentation/d/e/2PACX-1vQiaHizSNHS-5TKHNPKCLtS031h_usphcxqmd2uaSOADfgc8WOkJ2naCNX_2t7sMV64AXcj-TsGus1v/pub?start=false&loop=false&delayms=3000&slide=id.p1', '_blank')}
+                  onClick={() => { trackButtonClick('Request Investor Deck', 'Contact'); window.open('https://docs.google.com/presentation/d/e/2PACX-1vQiaHizSNHS-5TKHNPKCLtS031h_usphcxqmd2uaSOADfgc8WOkJ2naCNX_2t7sMV64AXcj-TsGus1v/pub?start=false&loop=false&delayms=3000&slide=id.p1', '_blank'); }}
                 >
                   Request Investor Deck
                   <FileText className="ml-2 h-4 w-4" />
@@ -96,7 +97,7 @@ const Contact = () => {
                 <Button 
                   className="w-full bg-accent hover:bg-accent/90" 
                   size="lg"
-                  onClick={() => window.open('https://docs.google.com/presentation/d/e/2PACX-1vQiaHizSNHS-5TKHNPKCLtS031h_usphcxqmd2uaSOADfgc8WOkJ2naCNX_2t7sMV64AXcj-TsGus1v/pub?start=false&loop=false&delayms=3000&slide=id.p1', '_blank')}
+                  onClick={() => { trackButtonClick('Schedule Demo', 'Contact'); window.open('https://docs.google.com/presentation/d/e/2PACX-1vQiaHizSNHS-5TKHNPKCLtS031h_usphcxqmd2uaSOADfgc8WOkJ2naCNX_2t7sMV64AXcj-TsGus1v/pub?start=false&loop=false&delayms=3000&slide=id.p1', '_blank'); }}
                 >
                   Schedule Demo
                   <Calendar className="ml-2 h-4 w-4" />
@@ -106,7 +107,7 @@ const Contact = () => {
                   variant="outline" 
                   className="w-full border-primary text-primary hover:bg-primary hover:text-primary-foreground"
                   size="lg"
-                  onClick={() => window.open('https://docs.google.com/presentation/d/e/2PACX-1vQiaHizSNHS-5TKHNPKCLtS031h_usphcxqmd2uaSOADfgc8WOkJ2naCNX_2t7sMV64AXcj-TsGus1v/pub?start=false&loop=false&delayms=3000&slide=id.p1', '_blank')}
+                  onClick={() => { trackButtonClick('Download Technical Overview', 'Contact'); window.open('https://docs.google.com/presentation/d/e/2PACX-1vQiaHizSNHS-5TKHNPKCLtS031h_usphcxqmd2uaSOADfgc8WOkJ2naCNX_2t7sMV64AXcj-TsGus1v/pub?start=false&loop=false&delayms=3000&slide=id.p1', '_blank'); }}
                 >
                   Download Technical Overview
                   <ArrowRight className="ml-2 h-4 w-4" />
