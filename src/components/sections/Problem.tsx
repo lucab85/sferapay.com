@@ -35,7 +35,7 @@ const Problem = () => {
             The Cross-Border Payment Crisis
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-primary">
-            A $40 Trillion Problem
+            A $40 Trillion Opportunity
           </h2>
           <p className="text-xl text-muted-foreground">
             Traditional cross-border payments are broken. Banks and businesses suffer from 
