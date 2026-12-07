@@ -58,7 +58,7 @@ const Team = () => {
                       Founder & CEO
                     </div>
                     <p className="text-muted-foreground leading-relaxed">
-                      Ex-JPMorgan, Red Hat, Dell Technologies. 18+ years in cloud infrastructure and banking IT. 
+                      Ex-Red Hat, Fortune 500 scale. 18+ years in cloud infrastructure and banking IT. 
                       Author of 7 tech books, veteran of open-source communities with 100k+ developer following.
                     </p>
                   </div>
