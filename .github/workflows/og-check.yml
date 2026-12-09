@@ -17,4 +17,4 @@ jobs:
       - name: Validate Open Graph / link preview
         uses: lucab85/site-og-check@main
         with:
-          url: https://sferapay.com/
+          url: https://flow-nexus-global.vercel.app/  # sferapay.com expired (not renewed, 2026-12)
