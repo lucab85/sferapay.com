@@ -5,10 +5,13 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
+type Gtag = (command: 'event', action: string, params: Record<string, unknown>) => void;
+
 // Google Analytics event tracking
 export function trackEvent(action: string, category: string, label?: string, value?: number) {
-  if (typeof window !== 'undefined' && (window as any).gtag) {
-    (window as any).gtag('event', action, {
+  const gtag = typeof window !== 'undefined' ? (window as Window & { gtag?: Gtag }).gtag : undefined;
+  if (gtag) {
+    gtag('event', action, {
       event_category: category,
       event_label: label,
       value: value,
